@@ -1,0 +1,60 @@
+20 Real-Life Class & Object Assignment Scenarios
+1. Library Book Tracker
+Create a Book class with attributes: title, author, and available_copies.Write a program to create 3 book objects and print their details.
+
+2. Gym Member Registration
+Design a Member class that stores: name, age, and membership_type.Ask the user to input details for 5 members and print all registered members.
+
+3. Laptop Inventory System
+Define a Laptop class with attributes: brand, ram, storage, and price.Create 3 laptops and print the one with the highest price.
+
+4. Movie Ticket Booking
+Build a MovieTicket class with movie_name, seat_no, and price.Create 3 tickets and print the total amount to be paid.
+
+5. Student Grade Record
+Make a Student class with name, roll_no, and marks.Ask the user for 3 student details and print who has the highest marks.
+
+6. E-Commerce Product Catalog
+Create a Product class with product_id, name, and price.Create a few products and display all those with price greater than ₹1000.
+
+7. Car Rental System
+Define a Car class with brand, model, and rental_price_per_day.Create 2–3 car objects and print which car is cheapest to rent.
+
+8. Hotel Room Management
+Design a Room class with room_no, room_type, and price_per_night.Create 3 rooms and display their details.
+
+9. Teacher Information System
+Create a Teacher class with name, subject, and experience_years.Create objects for multiple teachers and display the most experienced one.
+
+10. Online Course Enrollment
+Define a Course class with course_name, duration, and fee.Create 3 courses and print the total fee if a student takes all of them.
+
+11. Mobile Shop
+Design a Mobile class with brand, model, and price.Create 3 objects and print all mobiles above ₹30,000.
+
+12. Restaurant Menu
+Create a MenuItem class with item_name, category, and price.Print all menu items belonging to the “Main Course” category.
+
+13. Employee Payroll
+Define an Employee class with emp_id, name, and salary.Create 3 employee objects and print the total salary payout.
+
+14. Flight Booking System
+Make a Flight class with flight_no, source, and destination.Create a few flights and display all those flying from “Delhi”.
+
+15. Bus Ticket System
+Create a BusTicket class with passenger_name, source, destination, and fare.Display total fares collected from 3 passengers.
+
+16. Online Grocery Store
+Build a GroceryItem class with item_name, quantity, and price_per_unit.Calculate and print the total bill for all items in the cart.
+
+17. Real Estate Property Listing
+Define a Property class with location, area, and price.Display the property with the largest area.
+
+18. Hospital Patient Record
+Create a Patient class with name, age, and disease.Store 5 patients and print all who are above 60 years old.
+
+19. Weather Report
+Build a Weather class with city, temperature, and condition.Create weather data for 3 cities and print the city with the highest temperature.
+
+20. Sports Team Player List
+Design a Player class with name, sport, and age.Display all players who play “Cricket”.

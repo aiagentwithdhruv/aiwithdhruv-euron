@@ -1,0 +1,214 @@
+
+
+🧠 1. Basics & Conditionals
+	1.	Write a program that reads an integer and prints “Positive”, “Negative”, or “Zero”.
+	2.	Given a number, print whether it’s even or odd.
+	3.	Read three integers and print the maximum of the three.
+	4.	Read an integer and print “Leap Year” if it’s a leap year, otherwise “Not Leap Year”.
+	5.	Given a student’s score (0–100), print the grade: A (90+), B (80–89), C (70–79), D (60–69), F (<60).
+
+⸻
+
+🔁 2. Loops & Iterations
+	6.	Read an integer N and print all numbers from 1 to N using a for loop.
+	7.	Print the sum of the first N natural numbers using a for loop.
+	8.	Print the product (factorial) of a given positive integer using a for loop.
+	9.	Print all multiples of 3 between 1 and 100 using a for loop.
+	10.	Given a list of integers, print the count of even numbers using a for loop and conditionals.
+	11.	Given a list of numbers, print the largest and smallest values using a for loop (no built-ins like max/min).
+	12.	Read a string and count how many vowels it contains using a for loop and conditionals.
+	13.	Read a string and print it in reverse using a for loop (don’t use slicing).
+	14.	Print the multiplication table of a given number from 1 to 10 using a for loop.
+	15.	Given a list of names, print only those with length >= 5 using a for loop.
+	16.	For each number from 1 to 50, print the number and whether it is “even” or “odd”.
+	17.	Implement FizzBuzz: for 1..N, print “Fizz” if divisible by 3, “Buzz” if divisible by 5, “FizzBuzz” if both, else the number.
+	18.	Read an integer N and print the sum of all even numbers up to N.
+	19.	Given a list of integers, print the sum of values at even indices using a for loop.
+	20.	Given a list of integers, print the number of positive, negative, and zero values.
+	21.	Read two integers L and R; print all integers from L to R inclusive using a for loop.
+
+⸻
+
+🔡 3. Strings & Characters
+	22.	Given a string, print how many uppercase and lowercase letters it contains.
+	23.	Given a list of integers, print how many are divisible by both 2 and 3.
+	24.	Read a word and print whether it’s a palindrome (case-insensitive) using a for loop.
+	25.	For a given list of words, print only those that start with a vowel.
+	26.	Given a string, remove all digits and print the result using a for loop.
+	27.	Given a list of words, print the longest word and its length using a for loop.
+	28.	Read a string and print the index of the first occurrence of a given character (or -1 if not found) using a for loop.
+	29.	Read a string and print a frequency count of each character (skip spaces) using a for loop (dict allowed).
+	30.	Read a string and print the number of times two identical consecutive characters appear (e.g., “book” has 1 pair “oo”).
+	31.	Given a string, print “Yes” if it contains at least one digit, one lowercase, and one uppercase letter, else “No”.
+	32.	Read a string and print the index of all vowels found using a for loop.
+	33.	Given a string, compress consecutive runs of the same character (e.g., “aaabb” → “a3b2”) using a for loop.
+	34.	Given a sentence, print words whose first and last characters are the same (case-insensitive) using for loops.
+
+⸻
+
+🧮 4. Lists & Loops Practice
+	35.	Given N, print all squares from 1² to N² using a for loop.
+	36.	Given a list of integers, print the cumulative sums after each element using a for loop.
+	37.	Given a list of integers, print the second largest number using a for loop (no sorting).
+	38.	Given a list of integers, print a new list with only unique elements in their first appearance order using a for loop.
+	39.	Given a list of integers, print “Yes” if it contains two consecutive equal numbers, else “No”.
+	40.	Read a list of integers and print how many are strictly increasing compared to the previous element.
+	41.	Given a list of integers, print the sum of all even numbers up to N.
+	42.	Given two lists of equal length, print element-wise sums using a for loop.
+	43.	Given a list of integers, print the number of positive, negative, and zero values.
+	44.	Given a list of integers, print indices of all local maxima (greater than neighbors) using a for loop.
+	45.	Given a list of integers, print the length of the longest run of equal consecutive numbers using a for loop.
+
+⸻
+
+💡 5. Math & Logic Patterns
+	46.	Given an integer N, print the first N Fibonacci numbers using a for loop.
+	47.	Print all prime numbers from 2 to N using nested for loops and conditionals.
+	48.	Given an integer N, print whether it is prime using a for loop.
+	49.	For each number 1..N, print the number and the count of its divisors using a for loop.
+	50.	Given a positive integer, print its binary representation using repeated division logic with for/while replaced by for over a constructed range (simulate with loops and conditionals).
+	51.	For 1..N, print numbers that are Armstrong numbers (sum of digits^k equals the number, where k is digit count).
+	52.	For each number from 1..N, print the number and whether the sum of its digits is even or odd.
+	53.	Given N, print all Pythagorean triples (a, b, c) where 1 ≤ a < b < c ≤ N using nested for loops (basic brute force).
+	54.	Given a list of integers, print how many pairs (i, j) with i < j have arr[i] > arr[j] (count inversions) using nested for loops.
+	55.	Given a list of integers and a target T, print the indices of all pairs that sum to T using nested for loops.
+
+⸻
+
+🧱 6. Patterns & Printing
+	56.	Print a right-angled triangle of stars of height N using nested for loops.
+	57.	Print a pyramid of numbers (1 to row number) for N rows using nested for loops.
+	58.	Print a hollow rectangle of width W and height H using nested for loops and conditionals.
+	59.	For N lines, print numbers 1..i on the i-th line (1-indexed) using nested for loops.
+	60.	Print a hollow pyramid of stars with height N using nested for loops and conditionals.
+	61.	Read N and print a checkerboard pattern of size N using nested for loops.
+	62.	Given a grid size R×C, print a border of “#” and inside dots “.” using nested for loops (R, C ≥ 2).
+
+⸻
+
+🧩 7. Matrices & 2D Lists
+	63.	Given a list of lists (matrix), print the sum of each row using nested for loops.
+	64.	Given an NxN matrix, print the sum of its main diagonal using a for loop.
+	65.	Given an NxN matrix, print “Yes” if it’s symmetric along the main diagonal, else “No”.
+	66.	Given N, print an N×N matrix filled row-wise with numbers from 1 to N² using nested for loops.
+	67.	Given an N×N matrix, print the sum of both diagonals (avoid double-counting the center for odd N) using for loops.
+	68.	Given a list of lists of integers (ragged), print the maximum element across all sublists using nested for loops.
+
+⸻
+
+🧠 8. Data Structures & Logic
+	69.	Read a list of integers and print a new list where each element is replaced by “pos”, “neg”, or “zero”.
+	70.	Given a list of integers, print a new list where each item is replaced by the count of smaller elements to its right (use nested for loops).
+	71.	For a list of words, group them by their first letter and print counts per initial (dict allowed) using for and conditionals.
+	72.	Given two strings, print “Anagram” if they’re anagrams (case-insensitive, ignore spaces), else “Not Anagram” using for loops.
+	73.	Read a list of integers and print a new list where each element is replaced by the product of all other elements (without using division) using nested for loops.
+
+⸻
+
+🧮 9. Advanced Loops & Counting
+	74.	Read a sentence and print the number of words that have length >= 4.
+	75.	Given a list of integers, print the first index where the running sum exceeds a target T (or -1 if never).
+	76.	Given a list of integers, print the length of the longest increasing contiguous subsequence using a for loop.
+	77.	Given a string, print the most frequent character (if a tie, print any one) using for loops and conditionals.
+	78.	Given a list of temperatures (ints), count how many days are strictly warmer than the previous day.
+
+⸻
+
+⚙️ 10. Conditionals & Menus
+	79.	Create a menu-driven prompt (1–Add, 2–Subtract, 3–Multiply, 4–Divide), read choice and two numbers, and print result with conditionals (validate divide-by-zero).
+	80.	Read three sides and print whether they form a valid triangle; if valid, classify as scalene/isosceles/equilateral using conditionals.
+	81.	Given a list of integers, for each number print “prime” or “composite” (1 as “neither”).
+
+
+
+
+-----------------------=-------------------------------------------------=---------------------------------------
+
+Questions that will build your programming basis and make you efficient as per our discussion in class :
+
+
+Write a program that reads an integer and prints “Positive”, “Negative”, or “Zero”.
+Given a number, print whether it’s even or odd.
+Read three integers and print the maximum of the three.
+Read an integer and print “Leap Year” if it’s a leap year, otherwise “Not Leap Year”.
+Given a student’s score (0–100), print the grade: A (90+), B (80–89), C (70–79), D (60–69), F (<60).
+Read an integer N and print all numbers from 1 to N using a for loop.
+Print the sum of the first N natural numbers using a for loop.
+Print the product (factorial) of a given positive integer using a for loop.
+Print all multiples of 3 between 1 and 100 using a for loop.
+Given a list of integers, print the count of even numbers using a for loop and conditionals.
+Given a list of numbers, print the largest and smallest values using a for loop (no built-ins like max/min).
+Read a string and count how many vowels it contains using a for loop and conditionals.
+Read a string and print it in reverse using a for loop (don’t use slicing).
+Print the multiplication table of a given number from 1 to 10 using a for loop.
+Given a list of names, print only those with length >= 5 using a for loop.
+For each number from 1 to 50, print the number and whether it is “even” or “odd”.
+Implement FizzBuzz: for 1..N, print “Fizz” if divisible by 3, “Buzz” if divisible by 5, “FizzBuzz” if both, else the number.
+Read an integer N and print the sum of all even numbers up to N.
+Given a list of integers, print the sum of values at even indices using a for loop.
+Given a list of integers, print the number of positive, negative, and zero values.
+Read two integers L and R; print all integers from L to R inclusive using a for loop.
+Given a string, print how many uppercase and lowercase letters it contains.
+Given a list of integers, print how many are divisible by both 2 and 3.
+Read a word and print whether it’s a palindrome (case-insensitive) using a for loop.
+For a given list of words, print only those that start with a vowel.
+Given N, print all squares from 1² to N² using a for loop.
+Given a list of integers, print the cumulative sums after each element using a for loop.
+Given an integer N, print the first N Fibonacci numbers using a for loop.
+Read an integer N and print the sum of digits of N using a for loop over its string form.
+Read a sentence and print the number of words that have length >= 4.
+Given a list of integers, print the second largest number using a for loop (no sorting).
+Read a string and print the index of the first occurrence of a given character (or -1 if not found) using a for loop.
+Given a list of integers, print a new list with only unique elements in their first appearance order using a for loop.
+Print all prime numbers from 2 to N using nested for loops and conditionals.
+Given an integer N, print whether it is prime using a for loop.
+For each number 1..N, print the number and the count of its divisors using a for loop.
+Read a list of integers and print how many are strictly increasing compared to the previous element.
+Given a list of integers, print “Yes” if it contains two consecutive equal numbers, else “No”.
+Read a string and print a frequency count of each character (skip spaces) using a for loop (dict allowed).
+Print a right-angled triangle of stars of height N using nested for loops.
+Print a pyramid of numbers (1 to row number) for N rows using nested for loops.
+Print a hollow rectangle of width W and height H using nested for loops and conditionals.
+Given a list of lists (matrix), print the sum of each row using nested for loops.
+Given an NxN matrix, print the sum of its main diagonal using a for loop.
+Given an NxN matrix, print “Yes” if it’s symmetric along the main diagonal, else “No”.
+Read a list of integers and print a new list with each element replaced by “pos”, “neg”, or “zero”.
+Given a string, remove all digits and print the result using a for loop.
+Given a list of words, print the longest word and its length using a for loop.
+For numbers 1..N, print those that are perfect squares using a for loop and conditionals.
+Given two lists of equal length, print element-wise sums using a for loop.
+Read a string and print the number of times two identical consecutive characters appear (e.g., “book” has 1 pair “oo”).
+Given a list of integers, print the length of the longest increasing contiguous subsequence using a for loop.
+For 1..N, print numbers that are Armstrong numbers (sum of digits^k equals the number, where k is digit count).
+Given a positive integer, print its binary representation using repeated division logic with for/while replaced by for over a constructed range (simulate with loops and conditionals).
+Given a list of integers, print a new list where each item is replaced by the count of smaller elements to its right (use nested for loops).
+Read a string and print the index of all vowels found using a for loop.
+For each element in a list, print “increase”, “decrease”, or “same” compared to the previous element.
+Given a string, print “Yes” if it contains at least one digit, one lowercase, and one uppercase letter, else “No”.
+Create a menu-driven prompt (1–Add, 2–Subtract, 3–Multiply, 4–Divide), read choice and two numbers, and print result with conditionals (validate divide-by-zero).
+Read N and print a checkerboard pattern of size N using nested for loops.
+Given a list of integers, for each number print “prime” or “composite” (1 as “neither”).
+Given a list of temperatures (ints), count how many days are strictly warmer than the previous day.
+Given a list of integers, print the first index where the running sum exceeds a target T (or -1 if never).
+Given a string, compress consecutive runs of the same character (e.g., “aaabb” → “a3b2”) using a for loop.
+For a list of words, group them by their first letter and print counts per initial (dict allowed) using for and conditionals.
+Given a list of strings, print how many contain at least two vowels.
+For N lines, print numbers 1..i on the i-th line (1-indexed) using nested for loops.
+Print a hollow pyramid of stars with height N using nested for loops and conditionals.
+Given a list of integers, print indices of all local maxima (greater than neighbors) using a for loop.
+Read N and print all Pythagorean triples (a, b, c) where 1 ≤ a < b < c ≤ N using nested for loops (basic brute force).
+Given a string, print the most frequent character (if a tie, print any one) using for loops and conditionals.
+Given two strings, print “Anagram” if they’re anagrams (case-insensitive, ignore spaces), else “Not Anagram” using for loops.
+Read a list of integers and print a new list where each element is replaced by the product of all other elements (without using division) using nested for loops.
+Given N, print an N×N matrix filled row-wise with numbers from 1 to N² using nested for loops.
+Given an N×N matrix, print the sum of both diagonals (avoid double-counting the center for odd N) using for loops.
+Given a list of integers, print how many pairs (i, j) with i < j have arr[i] > arr[j] (count inversions) using nested for loops.
+Given a list of integers and a target T, print the indices of all pairs that sum to T using nested for loops.
+Given a sentence, print words whose first and last characters are the same (case-insensitive) using for loops.
+For each number from 1..N, print the number and whether the sum of its digits is even or odd.
+Given a list of lists of integers (ragged), print the maximum element across all sublists using nested for loops.
+Read three sides and print whether they form a valid triangle; if valid, classify as scalene/isosceles/equilateral using conditionals.
+Given a grid size R×C, print a border of “#” and inside dots “.” using nested for loops (R, C ≥ 2).
+Given a list of integers, print the length of the longest run of equal consecutive numbers using a for loop.
+
+

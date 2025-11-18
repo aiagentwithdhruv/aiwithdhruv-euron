@@ -1,0 +1,2 @@
+# Copy this file to `.env` in the project root or export the variable directly.
+OPENAI_API_KEY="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"

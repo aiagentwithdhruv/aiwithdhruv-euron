@@ -1,0 +1,35 @@
+STRING Inbuilt Functions 
+Write a Python program to count how many times the letter 'a' appears in a string using an inbuilt function.
+Given a string " Python is Fun! ", remove all extra spaces and convert it to uppercase.
+Write a program to check whether a given string starts with 'Hello' and ends with 'World'.
+Write a program to find the position of the substring 'data' in the string "Big data and data science".
+Take a user input string and display it in title case, lower case, and upper case formats.
+
+ LIST Inbuilt Functions 
+Write a Python program to find the maximum and minimum elements from a list using inbuilt functions.
+Given a list [10, 20, 30, 40, 50], use inbuilt functions to reverse it and calculate its sum.
+Write a program to count how many times the number 5 appears in the list [1, 5, 3, 5, 7, 5, 9].
+Write a Python program to sort a list of numbers and a list of strings separately using inbuilt functions.
+Merge two lists [1, 2, 3] and [4, 5, 6] using an inbuilt function and display the combined list.
+
+TUPLE Inbuilt Functions 
+Write a Python program to find the length, minimum, and maximum values of a tuple.
+Convert a tuple (10, 20, 30, 40) into a list, add an element 50, and then convert it back to a tuple.
+Given a tuple (5, 10, 15, 20, 25), count the number of times 15 appears using an inbuilt function.
+Write a Python program to find the index of element 20 in the tuple (10, 20, 30, 40, 50).
+
+DICTIONARY Inbuilt Functions 
+Create a dictionary {"name": "Alice", "age": 25, "city": "Delhi"} and use inbuilt functions to print all keys, values, and items.
+Write a program to remove a key 'age' from the dictionary using an inbuilt function.
+Merge two dictionaries using an inbuilt function:
+d1 = {'a': 10, 'b': 20}
+d2 = {'c': 30, 'd': 40}
+Write a Python program to get the value of a key 'salary' from a dictionary without causing an error if it doesn’t exist.
+
+ SET Inbuilt Functions 
+Write a Python program to find the union and intersection of two sets using inbuilt functions.
+Given two sets {1, 2, 3, 4} and {3, 4, 5, 6}, find the difference and symmetric difference using inbuilt functions.
+Write a program to check if one set is a subset or superset of another.
+Convert a list [1, 2, 2, 3, 4, 4, 5] into a set and remove duplicates using inbuilt functions.
+
+

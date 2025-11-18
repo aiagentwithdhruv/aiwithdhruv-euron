@@ -1,0 +1,52 @@
+INFO:root:Program started
+INFO:root:user entered; 10
+INFO:root:user has tnered: 2
+INFO:root:Result of division: 12
+INFO:root:Program ended successfully
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 4
+ERROR:root:An errro occured : invalid literal for int() with base 10: 'dfdd'
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 5
+INFO:root:user has tnered: 10
+INFO:root:Result of division: 15
+INFO:root:Program ended successfully
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 5
+ERROR:root:An errro occured : invalid literal for int() with base 10: 'g'
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 5
+ERROR:root:An errro occured : invalid literal for int() with base 10: 'fd'
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 4
+ERROR:root:An errro occured : invalid literal for int() with base 10: 'f'
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 5
+INFO:root:user has tnered: 4
+INFO:root:Result of division: 9
+INFO:root:Program ended successfully
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 5
+INFO:root:user has tnered: 3
+INFO:root:Result of division: 8
+INFO:root:Program ended successfully
+DEBUG:root:Exxecuttion Comleted
+INFO:root:Program started
+INFO:root:user entered; 4
+INFO:root:user has tnered: 5
+INFO:root:Result of division: 9
+INFO:root:Program ended successfully
+DEBUG:root:Exxecuttion Comleted
+2025-11-15 21:39:56,620 - INFO - Program started
+2025-11-15 21:39:58,024 - INFO - user entered; 5
+2025-11-15 21:39:58,649 - INFO - user has tnered: 7
+2025-11-15 21:39:58,649 - INFO - Result of division: 12
+2025-11-15 21:39:58,649 - INFO - Program ended successfully
+2025-11-15 21:39:58,649 - DEBUG - Exxecuttion Comleted

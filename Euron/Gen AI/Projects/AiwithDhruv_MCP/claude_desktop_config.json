@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "google-services": {
+      "command": "/Users/apple/Documents/Ai with Dhruv Content/Euron/Gen AI/Projects/AiwithDhruv_MCP/.venv/bin/python",
+      "args": [
+        "src/mcp_server.py"
+      ],
+      "cwd": "/Users/apple/Documents/Ai with Dhruv Content/Euron/Gen AI/Projects/AiwithDhruv_MCP",
+      "env": {}
+    },
+    "postgresql-db": {
+      "command": "/Users/apple/Documents/Ai with Dhruv Content/Euron/Gen AI/Projects/AiwithDhruv_MCP/.venv/bin/python",
+      "args": [
+        "src/postgres_db.py"
+      ],
+      "cwd": "/Users/apple/Documents/Ai with Dhruv Content/Euron/Gen AI/Projects/AiwithDhruv_MCP",
+      "env": {}
+    },
+    "mongodb": {
+      "command": "/Users/apple/Documents/Ai with Dhruv Content/Euron/Gen AI/Projects/AiwithDhruv_MCP/.venv/bin/python",
+      "args": [
+        "src/mongodb_mcp.py"
+      ],
+      "cwd": "/Users/apple/Documents/Ai with Dhruv Content/Euron/Gen AI/Projects/AiwithDhruv_MCP",
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,97 @@
+from dataclasses import dataclass, field
+from typing import Any, Dict, List, Optional
+
+@dataclass
+class Message:
+    role: str = "system"
+    content: str = ""
+
+@dataclass
+class Task:
+    id: str
+    payload: Optional[Dict[str, Any]] = field(default_factory=dict)
+
+# Minimal representation of agent capabilities
+@dataclass
+class AgentCapabilities:
+    names: List[str] = field(default_factory=list)
+    description: Optional[str] = None
+
+# A card / metadata structure for an agent
+@dataclass
+class AgentCard:
+    id: str
+    name: str
+    skills: List[str] = field(default_factory=list)
+    capabilities: Optional[AgentCapabilities] = None
+    meta: Dict[str, Any] = field(default_factory=dict)
+
+# Individual skill description
+@dataclass
+class AgentSkill:
+    name: str
+    description: Optional[str] = None
+    params: Dict[str, Any] = field(default_factory=dict)
+
+# Small data chunk structure used across the app
+from typing import Union
+
+@dataclass
+class DataPart:
+    name: str
+    content: Union[str, bytes, Dict[str, Any], List[Any]] = ""
+    metadata: Dict[str, Any] = field(default_factory=dict)
+
+# Small Part type expected by the codebase
+from typing import Union
+
+@dataclass
+class Part:
+    key: str
+    data: Union[str, bytes, Dict[str, Any], List[Any]] = ""
+    meta: Dict[str, Any] = field(default_factory=dict)
+
+# Small Role type used in the codebase
+from enum import Enum
+
+class Role(str, Enum):
+    SYSTEM = "system"
+    USER = "user"
+    ASSISTANT = "assistant"
+    TOOL = "tool"
+
+# Small TextPart used in the codebase
+from typing import Optional
+
+@dataclass
+class TextPart:
+    text: str
+    language: Optional[str] = None
+    confidence: Optional[float] = None
+    meta: Dict[str, Any] = field(default_factory=dict)
+
+# Transport protocol enum used by the app
+from enum import Enum
+
+class TransportProtocol(str, Enum):
+    HTTP = "http"
+    WEBSOCKET = "websocket"
+    GRPC = "grpc"
+    LOCAL = "local"
+
+# Optional small config holder if code expects it
+@dataclass
+class TransportConfig:
+    protocol: TransportProtocol = TransportProtocol.HTTP
+    host: str = "localhost"
+    port: int = 0
+    extra: Dict[str, Any] = field(default_factory=dict)
+
+# Add lowercase aliases so code using Role.user works
+try:
+    Role.user = Role.USER
+    Role.system = Role.SYSTEM
+    Role.assistant = Role.ASSISTANT
+    Role.tool = Role.TOOL
+except Exception:
+    pass

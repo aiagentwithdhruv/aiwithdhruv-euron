@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "google-services": {
+      "command": "python",
+      "args": [
+        "/Users/apple/Documents/Ai with Dhruv Content/Euron/AI ML Classes/Gen Ai Bootcamp Nov 2025/1st Nov MCP/mcppractical_zip_5S0c/src/mcp_server.py"
+      ],
+      "env": {}
+    },
+    "postgresql-db": {
+      "command": "python",
+      "args": [
+        "/Users/apple/Documents/Ai with Dhruv Content/Euron/AI ML Classes/Gen Ai Bootcamp Nov 2025/1st Nov MCP/mcppractical_zip_5S0c/src/mcp_server.py"
+      ],
+      "env": {}
+    },
+    "mongodb": {
+      "command": "python",
+      "args": [
+        "/Users/apple/Documents/Ai with Dhruv Content/Euron/AI ML Classes/Gen Ai Bootcamp Nov 2025/1st Nov MCP/mcppractical_zip_5S0c/src/mcp_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

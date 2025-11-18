@@ -1,0 +1,11 @@
+myenv/
+*.pyc
+__pycache__/
+.vscode/
+.DS_Store
+*.ipynb_checkpoints
+*.mp4
+*.mov
+*.avi
+*.pdf
+*.zip

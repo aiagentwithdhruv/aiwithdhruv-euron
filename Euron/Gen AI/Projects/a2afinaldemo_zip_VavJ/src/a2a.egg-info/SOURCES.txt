@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+setup.cfg
+src/a2a.egg-info/PKG-INFO
+src/a2a.egg-info/SOURCES.txt
+src/a2a.egg-info/dependency_links.txt
+src/a2a.egg-info/top_level.txt
